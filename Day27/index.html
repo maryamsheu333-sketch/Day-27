@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 27: Infinite Scroll</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .img-card { opacity: 0; transform: translateY(20px); transition: 0.5s all ease; }
+        .img-card.loaded { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="bg-zinc-50 min-h-screen p-4">
+
+    <h1 class="text-4xl font-black text-center text-zinc-800 my-10 uppercase tracking-tighter">Unsplash Infinity</h1>
+
+    <div id="image-container" class="columns-1 sm:columns-2 md:columns-3 lg:columns-4 gap-4 max-w-7xl mx-auto">
+        </div>
+
+    <div id="loader" class="flex justify-center py-20">
+        <div class="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-zinc-900"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
